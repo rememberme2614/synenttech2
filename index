@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synent Technologies</title>
+
+<meta name="description" content="Synent Technologies provides AI, cloud and modern software development services for startups and enterprises.">
+<meta name="keywords" content="AI development, web development company, startup tech services">
+<meta name="author" content="Synent Technologies">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+body{font-family:'Plus Jakarta Sans',sans-serif;}
+
+/* Optimization: Tell browser to prioritize rendering the top of the page */
+section { content-visibility: auto; contain-intrinsic-size: 1px 500px; }
+#home { content-visibility: visible; }
+
+.gradient-bg{background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);} 
+.accent-gradient{background:linear-gradient(90deg,#06b6d4,#10b981);} 
+.nav-blur{backdrop-filter:blur(12px); -webkit-backdrop-filter: blur(12px);} 
+
+.card-hover{transition:all .3s}
+.card-hover:hover{transform:translateY(-10px);box-shadow:0 20px 40px rgba(0,0,0,0.15);} 
+
+.nav-link::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+background:#06b6d4;
+left:0;
+bottom:-6px;
+transition:0.3s;
+}
+
+.nav-link:hover::after{width:100%;}
+button:hover,a:hover{transform:scale(1.05);transition:.2s}
+</style>
+</head>
+
+<body class="bg-white text-slate-900">
+
+<div id="progressBar" class="fixed top-0 left-0 h-1 bg-cyan-500 z-50" style="width:0%"></div>
+
+<div id="loader" class="fixed inset-0 bg-white flex items-center justify-center z-50">
+<div class="animate-spin rounded-full h-16 w-16 border-b-4 border-cyan-500"></div>
+</div>
+
+<nav id="navbar" class="fixed w-full z-40 top-0 bg-white/80 nav-blur border-b border-slate-200 transition-all duration-300">
+<div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 accent-gradient rounded-xl flex items-center justify-center shadow-lg">
+<i class="fa-solid fa-rocket text-white"></i>
+</div>
+<span class="text-2xl font-bold tracking-tight">SYNENT<span class="text-cyan-500">.</span></span>
+</div>
+
+<div class="hidden md:flex items-center space-x-10 font-semibold text-sm uppercase tracking-wider">
+<a href="#home" class="nav-link relative hover:text-cyan-500 transition">Home</a>
+<a href="#services" class="nav-link relative hover:text-cyan-500 transition">Services</a>
+<a href="#about" class="nav-link relative hover:text-cyan-500 transition">About</a>
+<a href="#tech" class="nav-link relative hover:text-cyan-500 transition">Tech</a>
+<a href="#internship" class="nav-link relative hover:text-cyan-500 transition">Careers</a>
+<a href="#contact" class="bg-slate-900 text-white px-6 py-3 rounded-xl hover:bg-cyan-600 transition shadow-lg">Contact</a>
+</div>
+<button id="menuBtn" class="md:hidden text-2xl"><i class="fa-solid fa-bars"></i></button>
+</div>
+
+<div id="mobileMenu" class="hidden md:hidden bg-white border-t border-slate-200">
+<div class="flex flex-col text-center py-6 space-y-6 font-semibold">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#tech">Tech</a>
+<a href="#internship">Careers</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<section id="home" class="pt-40 pb-32 gradient-bg text-white">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+<div data-aos="fade-up">
+<h1 class="text-5xl md:text-6xl font-extrabold mb-6">Scale Your Vision with <span class="text-cyan-400">Synent Technologies</span></h1>
+<p class="text-slate-300 text-lg mb-10">We engineer scalable AI powered platforms, modern web applications and cloud systems for global startups.</p>
+<div class="flex gap-4">
+<a href="#contact" class="accent-gradient px-10 py-4 rounded-xl font-bold">Start Your Project</a>
+<a href="#services" class="bg-slate-800 px-10 py-4 rounded-xl font-bold">Our Services</a>
+</div>
+</div>
+<div class="hidden md:block" data-aos="zoom-in">
+<img src="https://images.unsplash.com/photo-1551281044-8d8d3c7b6f0c?auto=format&fit=crop&q=80&w=1000" class="rounded-2xl shadow-2xl" alt="Software Dashboard">
+</div>
+</div>
+</section>
+
+<section class="py-20 bg-white">
+<div class="max-w-6xl mx-auto px-6 text-center">
+<h2 class="text-3xl font-bold mb-4">Powered by Leading Cloud & Developer Platforms</h2>
+<p class="text-slate-500 mb-12 max-w-2xl mx-auto">Our engineers build scalable applications using globally trusted developer platforms and cloud technologies.</p>
+<div class="grid grid-cols-2 md:grid-cols-6 gap-10 items-center logo-grid">
+<img src="https://cdn.simpleicons.org/vercel" class="h-12 mx-auto" alt="Vercel" loading="lazy">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" class="h-12 mx-auto" alt="Google Cloud" loading="lazy">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" class="h-12 mx-auto" alt="Docker" loading="lazy">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="h-12 mx-auto" alt="Github" loading="lazy">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" class="h-12 mx-auto" alt="React" loading="lazy">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" class="h-12 mx-auto" alt="NodeJS" loading="lazy">
+</div>
+</div>
+</section>
+
+<section id="services" class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-4">Core Services</h2>
+<p class="text-center text-slate-600 max-w-2xl mx-auto mb-16">We provide modern technology solutions designed to help startups and businesses build scalable, secure, and high-performance digital products.</p>
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="p-8 border rounded-xl hover:shadow-lg transition" data-aos="fade-up">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=70&w=600" class="rounded-lg mb-4 w-full h-40 object-cover" loading="lazy">
+<h3 class="text-xl font-semibold mb-3">Web Development</h3>
+<p class="text-slate-600">We design and develop modern, responsive, and scalable websites and web applications tailored to business needs.</p>
+</div>
+
+<div class="p-8 border rounded-xl hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="100">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=70&w=600" class="rounded-lg mb-4 w-full h-40 object-cover" loading="lazy">
+<h3 class="text-xl font-semibold mb-3">Software Development</h3>
+<p class="text-slate-600">Custom software solutions built using modern technologies to automate processes and improve business productivity.</p>
+</div>
+
+<div class="p-8 border rounded-xl hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="200">
+<img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=70&w=600" class="rounded-lg mb-4 w-full h-40 object-cover" loading="lazy">
+<h3 class="text-xl font-semibold mb-3">E-commerce Solutions</h3>
+<p class="text-slate-600">We design and develop scalable e-commerce platforms with secure payment integration, modern UI, and optimized performance to deliver seamless online shopping experiences.</p>
+</div>
+
+<div class="p-8 border rounded-xl hover:shadow-lg transition" data-aos="fade-up">
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=70&w=600" class="rounded-lg mb-4 w-full h-40 object-cover" loading="lazy">
+<h3 class="text-xl font-semibold mb-3">Consulting Services</h3>
+<p class="text-slate-600">Our technology consulting helps startups and businesses choose the right tech stack, improve system architecture, and accelerate product development with expert guidance.</p>
+</div>
+
+<div class="p-8 border rounded-xl hover:shadow-lg transition" data-aos="fade-up" data-aos-delay="100">
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=70&w=600" class="rounded-lg mb-4 w-full h-40 object-cover" loading="lazy">
+<h3 class="text-xl font-semibold mb-3">Data & Analytics</h3>
+<p class="text-slate-600">We help organizations transform raw data into valuable insights using analytics, dashboards, and data-driven strategies for smarter decision making.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="py-24 bg-slate-900 text-white">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-10 text-center">
+<div><h3 class="text-4xl font-bold text-cyan-400">50+</h3><p class="text-slate-400">Projects Delivered</p></div>
+<div><h3 class="text-4xl font-bold text-cyan-400">20+</h3><p class="text-slate-400">Startup Clients</p></div>
+<div><h3 class="text-4xl font-bold text-cyan-400">10+</h3><p class="text-slate-400">Technologies Used</p></div>
+</div>
+</section>
+
+<section id="tech" class="py-24 bg-slate-50">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h2 class="text-4xl font-bold mb-16">Our Technology Stack</h2>
+<div class="grid grid-cols-3 md:grid-cols-6 gap-10 text-5xl text-slate-600">
+<i class="fab fa-react"></i><i class="fab fa-node"></i><i class="fab fa-python"></i>
+<i class="fab fa-aws"></i><i class="fab fa-docker"></i><i class="fab fa-github"></i>
+</div>
+</div>
+</section>
+
+<section id="about" class="py-24 bg-slate-50">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+<div data-aos="fade-right">
+<h2 class="text-4xl font-bold mb-6">Pioneering Secure & Scalable Digital Solutions</h2>
+<p class="text-slate-600 mb-4">Synent Technologies was founded on the principle of bridging the gap between complex engineering and seamless user experiences. We specialize in building robust, AI-driven platforms that are designed to scale alongside your business.</p>
+<p class="text-slate-600">Our team of expert engineers focuses on high-performance web applications and cloud infrastructure, ensuring that every line of code we write is optimized for both speed and long-term security.</p>
+</div>
+<div data-aos="fade-left">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&q=80&w=800" class="rounded-3xl shadow-xl" loading="lazy">
+</div>
+</div>
+</section>
+
+<section class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-16">What Our Clients Say</h2>
+<div class="grid md:grid-cols-3 gap-8">
+    
+<div class="p-8 bg-slate-50 rounded-2xl border card-hover" data-aos="fade-up">
+<div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+<p class="text-slate-600 mb-6">"Synent Technologies didn't just build our platform; they architected a secure environment that passed our first security audit with flying colors."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-cyan-500 rounded-full flex items-center justify-center text-white font-bold">FC</div>
+<div><h4 class="font-bold">FinTech Founder</h4><p class="text-xs text-slate-400 uppercase tracking-widest">United States</p></div>
+</div>
+</div>
+
+<div class="p-8 bg-slate-50 rounded-2xl border card-hover" data-aos="fade-up" data-aos-delay="100">
+<div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+<p class="text-slate-600 mb-6">"We needed a scalable solution that could handle 10k+ concurrent users. Synent delivered a high-performance ecosystem that doubled our load speeds."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-emerald-500 rounded-full flex items-center justify-center text-white font-bold">ED</div>
+<div><h4 class="font-bold">E-commerce Director</h4><p class="text-xs text-slate-400 uppercase tracking-widest">United Kingdom</p></div>
+</div>
+</div>
+
+<div class="p-8 bg-slate-50 rounded-2xl border card-hover" data-aos="fade-up" data-aos-delay="200">
+<div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+<p class="text-slate-600 mb-6">"Working with Synent felt like having a dedicated CTO. Their expertise in cloud infrastructure saved us months of development time."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-indigo-500 rounded-full flex items-center justify-center text-white font-bold">TL</div>
+<div><h4 class="font-bold">Tech Lead, SaaS</h4><p class="text-xs text-slate-400 uppercase tracking-widest">Germany</p></div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section id="internship" class="py-24 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold mb-4">Internship Program 2026</h2>
+<p class="text-slate-600 max-w-xl mx-auto">Get hands-on experience working on real-world tech stacks.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="p-8 bg-slate-50 rounded-3xl border card-hover" data-aos="fade-up">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=70&w=500" class="rounded-xl mb-4" loading="lazy">
+<h3 class="text-xl font-bold mb-2">Web Development</h3>
+<p class="text-slate-600 text-sm mb-6">Develop responsive and interactive websites using HTML, CSS, and JavaScript. Learn modern web development practices, UI design principles, and how real web applications are built and deployed.</p>
+<a href="https://docs.google.com/forms" class="block text-center w-full py-3 border-2 border-slate-900 font-bold rounded-xl hover:bg-slate-900 hover:text-white transition">Apply Now</a>
+<div class="mt-4 text-sm text-slate-500 space-y-1"><p><strong>Duration:</strong> 4-6 Weeks</p><p><strong>Mode:</strong> Remote</p></div>
+</div>
+
+<div class="p-8 bg-slate-50 rounded-3xl border card-hover" data-aos="fade-up" data-aos-delay="100">
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=70&w=500" class="rounded-xl mb-4" loading="lazy">
+<h3 class="text-xl font-bold mb-2">Python Programming</h3>
+<p class="text-slate-600 text-sm mb-6">Learn core Python concepts while building real-world scripts and applications. Gain experience in automation, API usage, and writing clean, efficient code commonly used in backend development and data-related tasks.</p>
+<a href="https://docs.google.com/forms" class="block text-center w-full py-3 border-2 border-slate-900 font-bold rounded-xl hover:bg-slate-900 hover:text-white transition">Apply Now</a>
+<div class="mt-4 text-sm text-slate-500 space-y-1"><p><strong>Duration:</strong> 4-6 Weeks</p><p><strong>Mode:</strong> Remote</p></div>
+</div>
+
+<div class="p-8 bg-slate-50 rounded-3xl border card-hover" data-aos="fade-up" data-aos-delay="200">
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=70&w=500" class="rounded-xl mb-4" loading="lazy">
+<h3 class="text-xl font-bold mb-2">Data Science</h3>
+<p class="text-slate-600 text-sm mb-6">Work with real datasets to learn data analysis, visualization, and basic machine learning techniques using tools like Pandas, NumPy, and Matplotlib to extract meaningful insights from data.</p>
+<a href="https://docs.google.com/forms" class="block text-center w-full py-3 border-2 border-slate-900 font-bold rounded-xl hover:bg-slate-900 hover:text-white transition">Apply Now</a>
+<div class="mt-4 text-sm text-slate-500 space-y-1"><p><strong>Duration:</strong> 4-6 Weeks</p><p><strong>Mode:</strong> Remote</p></div>
+</div>
+
+
+</div>
+</div>
+</section>
+
+<section id="faq" class="py-24 bg-slate-50">
+<div class="max-w-4xl mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-16">Internship FAQ</h2>
+<div class="space-y-4">
+<div class="border rounded-xl bg-white"><button class="faq-btn w-full text-left p-5 flex justify-between font-semibold">Who can apply for the internship?<i class="fa-solid fa-plus"></i></button><div class="faq-content hidden px-5 pb-5 text-slate-600">Students from Computer Science, IT, or related fields can apply for the Synent internship program.</div></div>
+<div class="border rounded-xl bg-white"><button class="faq-btn w-full text-left p-5 flex justify-between font-semibold">Is the internship remote or onsite?<i class="fa-solid fa-plus"></i></button><div class="faq-content hidden px-5 pb-5 text-slate-600">Most internships are conducted remotely allowing students from different cities to participate.</div></div>
+<div class="border rounded-xl bg-white"><button class="faq-btn w-full text-left p-5 flex justify-between font-semibold">Will interns work on real projects?<i class="fa-solid fa-plus"></i></button><div class="faq-content hidden px-5 pb-5 text-slate-600">Yes. Interns get practical experience by working on real development projects.</div></div>
+<div class="border rounded-xl bg-white"><button class="faq-btn w-full text-left p-5 flex justify-between font-semibold">Do interns receive a certificate?<i class="fa-solid fa-plus"></i></button><div class="faq-content hidden px-5 pb-5 text-slate-600">Yes, interns who successfully complete the internship will receive an official certificate.</div></div>
+<div class="border rounded-xl bg-white"><button class="faq-btn w-full text-left p-5 flex justify-between font-semibold">How long is the internship duration?<i class="fa-solid fa-plus"></i></button><div class="faq-content hidden px-5 pb-5 text-slate-600">The internship duration usually ranges from 4 to 8 weeks depending on the role.</div></div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="py-24 bg-slate-900 text-white">
+<div class="max-w-3xl mx-auto px-6 text-center">
+<h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+<form class="space-y-4">
+<input type="text" placeholder="Name" class="w-full p-3 rounded-lg text-black">
+<input type="email" placeholder="Email" class="w-full p-3 rounded-lg text-black">
+<textarea placeholder="Message" class="w-full p-3 rounded-lg text-black"></textarea>
+<button class="bg-cyan-500 px-8 py-3 rounded-xl font-bold hover:bg-cyan-400 transition">Send Message</button>
+</form>
+<p class="text-slate-400 mt-8">hello@synent.tech</p>
+</div>
+</section>
+
+<footer class="bg-slate-900 text-white pt-16 pb-8">
+<div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-10">
+<div><h3 class="text-xl font-bold mb-4">Synent Technologies</h3><p class="text-slate-400 text-sm">Empowering students and startups with real-world technology experience, internships, and innovative digital solutions.</p></div>
+<div><h4 class="font-semibold mb-4">Quick Links</h4><ul class="space-y-2 text-slate-400 text-sm"><li><a href="#services" class="hover:text-white">Services</a></li><li><a href="#tech" class="hover:text-white">Tech Stack</a></li><li><a href="#internship" class="hover:text-white">Internships</a></li><li><a href="#faq" class="hover:text-white">FAQ</a></li></ul></div>
+<div><h4 class="font-semibold mb-4">Resources</h4><ul class="space-y-2 text-slate-400 text-sm"><li><a href="#" class="hover:text-white">Privacy Policy</a></li><li><a href="#" class="hover:text-white">Terms & Conditions</a></li></ul></div>
+<div><h4 class="font-semibold mb-4">Contact</h4><p class="text-slate-400 text-sm mb-2"><i class="fa-solid fa-envelope mr-2"></i>contact@synent.com</p><p class="text-slate-400 text-sm mb-4"><i class="fa-solid fa-location-dot mr-2"></i>India</p>
+<div class="flex gap-4 text-lg"><a href="#" class="hover:text-cyan-400"><i class="fa-brands fa-linkedin"></i></a><a href="#" class="hover:text-cyan-400"><i class="fa-brands fa-github"></i></a></div></div>
+</div>
+<div class="border-t border-slate-700 mt-10 pt-6 text-center text-slate-400 text-sm">© 2026 Synent Technologies. All rights reserved.</div>
+</footer>
+
+<a href="#contact" class="fixed bottom-6 right-6 bg-cyan-500 text-white px-6 py-3 rounded-full shadow-lg z-30">Start Project</a>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({ once: true });
+window.addEventListener("load",()=>{document.getElementById("loader").style.display="none"})
+const menuBtn=document.getElementById("menuBtn"); const mobileMenu=document.getElementById("mobileMenu");
+menuBtn.addEventListener("click",()=>{mobileMenu.classList.toggle("hidden")})
+
+window.addEventListener("scroll",()=>{
+let winScroll=document.body.scrollTop||document.documentElement.scrollTop
+let height=document.documentElement.scrollHeight-document.documentElement.clientHeight
+let scrolled=(winScroll/height)*100
+document.getElementById("progressBar").style.width=scrolled+"%"
+if(window.scrollY>50){document.getElementById("navbar").classList.add("shadow-lg")}else{document.getElementById("navbar").classList.remove("shadow-lg")}
+})
+
+const faqBtns = document.querySelectorAll(".faq-btn")
+faqBtns.forEach(btn=>{btn.addEventListener("click",()=>{
+const content = btn.nextElementSibling; const icon = btn.querySelector("i")
+content.classList.toggle("hidden")
+if(content.classList.contains("hidden")){icon.classList.replace("fa-minus","fa-plus")}else{icon.classList.replace("fa-plus","fa-minus")}
+})})
+</script>
+
+<div id="hiringPopup" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-50 opacity-0 pointer-events-none transition-opacity duration-300">
+<div id="popupCard" class="bg-white rounded-2xl shadow-2xl max-w-lg w-full p-8 relative transform scale-90 transition duration-300">
+<button onclick="closePopup()" class="absolute top-4 right-4 text-gray-500 hover:text-black text-xl"><i class="fa-solid fa-xmark"></i></button>
+<div class="flex justify-center mb-4"><div class="bg-cyan-100 p-4 rounded-full"><i class="fa-solid fa-briefcase text-cyan-600 text-2xl"></i></div></div>
+<h2 class="text-2xl font-bold text-center mb-3">We're Hiring Interns</h2>
+<p class="text-slate-600 text-center mb-6">Kickstart your tech career with Synent Technologies. Work on real-world projects, learn modern technologies, and gain valuable industry experience.</p>
+<div class="flex justify-center gap-4">
+<a href="#internship" onclick="closePopup()" class="bg-cyan-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-cyan-600 transition">Apply Now</a>
+<button onclick="closePopup()" class="border border-slate-300 px-6 py-3 rounded-lg hover:bg-slate-100 transition">Maybe Later</button>
+</div>
+</div>
+</div>
+
+<script>
+window.addEventListener("load", () => {
+setTimeout(() => {
+document.getElementById("hiringPopup").classList.remove("opacity-0","pointer-events-none")
+document.getElementById("popupCard").classList.remove("scale-90")
+},2500)
+})
+function closePopup(){ document.getElementById("hiringPopup").classList.add("opacity-0","pointer-events-none") }
+</script>
+</body>
+</html>
