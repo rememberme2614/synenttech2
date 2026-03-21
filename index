@@ -227,20 +227,19 @@ button:hover,a:hover{transform:scale(1.05);transition:.2s}
 </div>
 </section>
 
-
 <section id="internship" class="py-24 bg-white">
 <div class="max-w-7xl mx-auto px-6">
 <div class="text-center mb-16">
 <h2 class="text-4xl font-bold mb-4">Internship Program 2026</h2>
 <p class="text-slate-600 max-w-xl mx-auto">Get hands-on experience working on real-world tech stacks.</p>
 </div>
-<div class="grid md:grid-cols-3 gap-8">
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
 
 <div class="p-8 bg-slate-50 rounded-3xl border card-hover" data-aos="fade-up">
 <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=70&w=500" class="rounded-xl mb-4" loading="lazy">
 <h3 class="text-xl font-bold mb-2">Web Development</h3>
 <p class="text-slate-600 text-sm mb-6">Develop responsive and interactive websites using HTML, CSS, and JavaScript. Learn modern web development practices, UI design principles, and how real web applications are built and deployed.</p>
-<a href="https://docs.google.com/forms" class="block text-center w-full py-3 border-2 border-slate-900 font-bold rounded-xl hover:bg-slate-900 hover:text-white transition">Apply Now</a>
+<a href="https://forms.gle/RsqKoYnzSurB35Yz8" target="_blank" class="block text-center w-full py-3 border-2 border-slate-900 font-bold rounded-xl hover:bg-slate-900 hover:text-white transition">Apply Now</a>
 <div class="mt-4 text-sm text-slate-500 space-y-1"><p><strong>Duration:</strong> 4-6 Weeks</p><p><strong>Mode:</strong> Remote</p></div>
 </div>
 
@@ -248,7 +247,7 @@ button:hover,a:hover{transform:scale(1.05);transition:.2s}
 <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=70&w=500" class="rounded-xl mb-4" loading="lazy">
 <h3 class="text-xl font-bold mb-2">Python Programming</h3>
 <p class="text-slate-600 text-sm mb-6">Learn core Python concepts while building real-world scripts and applications. Gain experience in automation, API usage, and writing clean, efficient code commonly used in backend development and data-related tasks.</p>
-<a href="https://docs.google.com/forms" class="block text-center w-full py-3 border-2 border-slate-900 font-bold rounded-xl hover:bg-slate-900 hover:text-white transition">Apply Now</a>
+<a href="https://forms.gle/RsqKoYnzSurB35Yz8" target="_blank" class="block text-center w-full py-3 border-2 border-slate-900 font-bold rounded-xl hover:bg-slate-900 hover:text-white transition">Apply Now</a>
 <div class="mt-4 text-sm text-slate-500 space-y-1"><p><strong>Duration:</strong> 4-6 Weeks</p><p><strong>Mode:</strong> Remote</p></div>
 </div>
 
@@ -256,14 +255,22 @@ button:hover,a:hover{transform:scale(1.05);transition:.2s}
 <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=70&w=500" class="rounded-xl mb-4" loading="lazy">
 <h3 class="text-xl font-bold mb-2">Data Science</h3>
 <p class="text-slate-600 text-sm mb-6">Work with real datasets to learn data analysis, visualization, and basic machine learning techniques using tools like Pandas, NumPy, and Matplotlib to extract meaningful insights from data.</p>
-<a href="https://docs.google.com/forms" class="block text-center w-full py-3 border-2 border-slate-900 font-bold rounded-xl hover:bg-slate-900 hover:text-white transition">Apply Now</a>
+<a href="https://forms.gle/RsqKoYnzSurB35Yz8" target="_blank" class="block text-center w-full py-3 border-2 border-slate-900 font-bold rounded-xl hover:bg-slate-900 hover:text-white transition">Apply Now</a>
 <div class="mt-4 text-sm text-slate-500 space-y-1"><p><strong>Duration:</strong> 4-6 Weeks</p><p><strong>Mode:</strong> Remote</p></div>
 </div>
 
+<div class="p-8 bg-slate-50 rounded-3xl border card-hover" data-aos="fade-up" data-aos-delay="300">
+<img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&q=70&w=500" class="rounded-xl mb-4 w-full h-40 object-cover" loading="lazy">
+<h3 class="text-xl font-bold mb-2">Graphic Design</h3>
+<p class="text-slate-600 text-sm mb-6">Master visual communication, UI/UX principles, and industry tools to create high-impact digital assets and brand identities.</p>
+<a href="https://forms.gle/RsqKoYnzSurB35Yz8" target="_blank" class="block text-center w-full py-3 border-2 border-slate-900 font-bold rounded-xl hover:bg-slate-900 hover:text-white transition">Apply Now</a>
+<div class="mt-4 text-sm text-slate-500 space-y-1"><p><strong>Duration:</strong> 4-6 Weeks</p><p><strong>Mode:</strong> Remote</p></div>
+</div>
 
 </div>
 </div>
 </section>
+
 
 <section id="faq" class="py-24 bg-slate-50">
 <div class="max-w-4xl mx-auto px-6">
@@ -279,27 +286,199 @@ button:hover,a:hover{transform:scale(1.05);transition:.2s}
 </section>
 
 <section id="contact" class="py-24 bg-slate-900 text-white">
-<div class="max-w-3xl mx-auto px-6 text-center">
-<h2 class="text-3xl font-bold mb-6">Contact Us</h2>
-<form class="space-y-4">
-<input type="text" placeholder="Name" class="w-full p-3 rounded-lg text-black">
-<input type="email" placeholder="Email" class="w-full p-3 rounded-lg text-black">
-<textarea placeholder="Message" class="w-full p-3 rounded-lg text-black"></textarea>
-<button class="bg-cyan-500 px-8 py-3 rounded-xl font-bold hover:bg-cyan-400 transition">Send Message</button>
-</form>
-<p class="text-slate-400 mt-8">hello@synent.tech</p>
+<div class="max-w-7xl mx-auto px-6">
+    <div class="grid lg:grid-cols-2 gap-16 items-start">
+        
+        <div data-aos="fade-right">
+            <h2 class="text-4xl font-bold mb-6">Let's Build Something <span class="text-cyan-400">Extraordinary</span></h2>
+            <p class="text-slate-400 mb-10 text-lg">Whether you're a startup looking to scale or a student aiming to kickstart your tech career, our team in Hyderabad is ready to collaborate.</p>
+            
+            <div class="grid sm:grid-cols-2 gap-8">
+                <div class="space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center text-cyan-400 shadow-lg">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <p class="text-xs font-bold text-slate-500 uppercase tracking-widest">Email Us</p>
+                    <a href="mailto:synenttech@gmail.com" class="text-lg hover:text-cyan-400 transition break-all">synenttech@gmail.com</a>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center text-emerald-400 shadow-lg">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <p class="text-xs font-bold text-slate-500 uppercase tracking-widest">Office Location</p>
+                    <p class="text-slate-300">Phase 2, HITEC City, Hyderabad, Telangana 500081</p>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center text-yellow-400 shadow-lg">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <p class="text-xs font-bold text-slate-500 uppercase tracking-widest">Operational Hours</p>
+                    <p class="text-slate-300">Mon - Fri: 10 AM - 6 PM<br><span class="text-slate-500 italic text-sm">Sat-Sun: Closed</span></p>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-slate-800 flex items-center justify-center text-indigo-400 shadow-lg">
+                        <i class="fa-solid fa-share-nodes"></i>
+                    </div>
+                    <p class="text-xs font-bold text-slate-500 uppercase tracking-widest">Connect</p>
+                    <div class="flex gap-4 pt-1">
+                        <a href="https://www.linkedin.com/company/talentforge-services/" target="_blank" class="text-xl hover:text-cyan-400 transition"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/synenttech" target="_blank" class="text-xl hover:text-pink-500 transition"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-slate-800 p-8 md:p-10 rounded-3xl shadow-2xl border border-slate-700" data-aos="fade-left">
+            <h3 class="text-2xl font-bold mb-6 text-white">Send a Message</h3>
+            
+            <div id="form-success" class="hidden mb-6 p-4 bg-emerald-500/20 border border-emerald-500 text-emerald-400 rounded-xl text-center font-bold">
+                <i class="fa-solid fa-circle-check mr-2"></i> Message sent successfully!
+            </div>
+
+            <form id="contact-form" action="https://formspree.io/f/xpqynnyo" method="POST" class="space-y-5">
+                <div class="space-y-2">
+                    <label class="text-xs font-bold text-slate-400 uppercase tracking-tighter">Your Name</label>
+                    <input type="text" name="full_name" required placeholder="John Doe" class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700 text-white focus:border-cyan-500 outline-none transition">
+                </div>
+                
+                <div class="space-y-2">
+                    <label class="text-xs font-bold text-slate-400 uppercase tracking-tighter">Email Address</label>
+                    <input type="email" name="email" required placeholder="john@example.com" class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700 text-white focus:border-cyan-500 outline-none transition">
+                </div>
+                
+                <div class="space-y-2">
+                    <label class="text-xs font-bold text-slate-400 uppercase tracking-tighter">Inquiry Type</label>
+                    <select name="inquiry_type" class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700 text-white focus:border-cyan-500 outline-none transition">
+                        <option value="Project Consultation">Project Consultation</option>
+                        <option value="Internship Application">Internship Application</option>
+                        <option value="General Inquiry">General Inquiry</option>
+                    </select>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-xs font-bold text-slate-400 uppercase tracking-tighter">Message</label>
+                    <textarea name="message" required placeholder="Tell us how we can help..." class="w-full p-4 rounded-xl bg-slate-900 border border-slate-700 text-white h-32 focus:border-cyan-500 outline-none transition"></textarea>
+                </div>
+
+                <input type="text" name="_gotcha" style="display:none" />
+
+                <button type="submit" id="submit-btn" class="w-full accent-gradient py-4 rounded-xl font-bold text-lg hover:shadow-lg hover:shadow-cyan-500/20 transition-all duration-300">
+                    <span id="btn-text">Send Message</span> <i class="fa-solid fa-paper-plane ml-2 text-sm"></i>
+                </button>
+            </form>
+        </div>
+    </div>
 </div>
 </section>
 
-<footer class="bg-slate-900 text-white pt-16 pb-8">
-<div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-10">
-<div><h3 class="text-xl font-bold mb-4">Synent Technologies</h3><p class="text-slate-400 text-sm">Empowering students and startups with real-world technology experience, internships, and innovative digital solutions.</p></div>
-<div><h4 class="font-semibold mb-4">Quick Links</h4><ul class="space-y-2 text-slate-400 text-sm"><li><a href="#services" class="hover:text-white">Services</a></li><li><a href="#tech" class="hover:text-white">Tech Stack</a></li><li><a href="#internship" class="hover:text-white">Internships</a></li><li><a href="#faq" class="hover:text-white">FAQ</a></li></ul></div>
-<div><h4 class="font-semibold mb-4">Resources</h4><ul class="space-y-2 text-slate-400 text-sm"><li><a href="#" class="hover:text-white">Privacy Policy</a></li><li><a href="#" class="hover:text-white">Terms & Conditions</a></li></ul></div>
-<div><h4 class="font-semibold mb-4">Contact</h4><p class="text-slate-400 text-sm mb-2"><i class="fa-solid fa-envelope mr-2"></i>contact@synent.com</p><p class="text-slate-400 text-sm mb-4"><i class="fa-solid fa-location-dot mr-2"></i>India</p>
-<div class="flex gap-4 text-lg"><a href="#" class="hover:text-cyan-400"><i class="fa-brands fa-linkedin"></i></a><a href="#" class="hover:text-cyan-400"><i class="fa-brands fa-github"></i></a></div></div>
-</div>
-<div class="border-t border-slate-700 mt-10 pt-6 text-center text-slate-400 text-sm">© 2026 Synent Technologies. All rights reserved.</div>
+<script>
+    const contactForm = document.getElementById('contact-form');
+    const formSuccess = document.getElementById('form-success');
+    const submitBtn = document.getElementById('submit-btn');
+    const btnText = document.getElementById('btn-text');
+
+    contactForm.onsubmit = async (e) => {
+        e.preventDefault();
+        btnText.innerHTML = "Sending...";
+        submitBtn.disabled = true;
+
+        const formData = new FormData(contactForm);
+        
+        try {
+            const response = await fetch(contactForm.action, {
+                method: 'POST',
+                body: formData,
+                headers: { 'Accept': 'application/json' }
+            });
+
+            if (response.ok) {
+                contactForm.classList.add('hidden');
+                formSuccess.classList.remove('hidden');
+                contactForm.reset();
+            } else {
+                alert("Oops! There was a problem submitting your form.");
+                btnText.innerHTML = "Send Message";
+                submitBtn.disabled = false;
+            }
+        } catch (error) {
+            alert("Oops! There was a problem connecting to the server.");
+            btnText.innerHTML = "Send Message";
+            submitBtn.disabled = false;
+        }
+    };
+</script>
+
+<footer class="bg-slate-900 text-white pt-24 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+            
+            <div class="space-y-6">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 accent-gradient rounded-lg flex items-center justify-center">
+                        <i class="fa-solid fa-rocket text-white text-sm"></i>
+                    </div>
+                    <span class="text-xl font-bold tracking-tight">SYNENT<span class="text-cyan-500">.</span></span>
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Pioneering the next generation of secure, scalable, and AI-driven digital ecosystems. Engineering excellence from Hyderabad to the world.
+                </p>
+                <div class="flex gap-4">
+                    <a href="https://www.linkedin.com/company/talentforge-services/" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-cyan-500 transition shadow-lg">
+                        <i class="fa-brands fa-linkedin-in text-sm"></i>
+                    </a>
+                    <a href="https://www.instagram.com/synenttech" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-pink-600 transition shadow-lg">
+                        <i class="fa-brands fa-instagram text-sm"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-sm font-bold uppercase tracking-widest text-cyan-500 mb-6">Expertise</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="#services" class="hover:text-white transition">Web Architecture</a></li>
+                    <li><a href="#services" class="hover:text-white transition">Cloud Solutions</a></li>
+                    <li><a href="#services" class="hover:text-white transition">AI Integration</a></li>
+                    <li><a href="#tech" class="hover:text-white transition">Security Audits</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-sm font-bold uppercase tracking-widest text-cyan-500 mb-6">Careers</h4>
+                <ul class="space-y-4 text-slate-400 text-sm">
+                    <li><a href="#internship" class="hover:text-white transition">Apply for 2026</a></li>
+                    <li><a href="#internship" class="hover:text-white transition">Web Dev Track</a></li>
+                    <li><a href="#internship" class="hover:text-white transition">Python Automation</a></li>
+                    <li><a href="#internship" class="hover:text-white transition">Data Analytics</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-sm font-bold uppercase tracking-widest text-cyan-500 mb-6">Newsletter</h4>
+                <p class="text-slate-400 text-sm mb-4">Get notified about new internship batches and tech insights.</p>
+                <form action="https://formspree.io/f/xpqynnyo" method="POST" class="relative">
+                    <input type="email" name="subscriber_email" placeholder="email@example.com" required 
+                           class="w-full bg-slate-800 border border-slate-700 rounded-xl py-3 px-4 text-sm focus:outline-none focus:border-cyan-500 transition">
+                    <button type="submit" class="absolute right-2 top-1.5 bg-cyan-500 p-1.5 rounded-lg hover:bg-cyan-400 transition">
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500 font-medium">
+            <p>© 2026 Synent Technologies. All rights reserved.</p>
+            <div class="flex gap-8">
+                <a href="https://docs.google.com/document/d/1cVhfaCbEW15zqb8QkCf5_4_6Eu15CKzvZ1A6VnpU2F4/edit?usp=sharing" target="_blank" class="hover:text-white transition">Privacy Policy</a>
+                <a href="https://docs.google.com/document/d/1cVhfaCbEW15zqb8QkCf5_4_6Eu15CKzvZ1A6VnpU2F4/edit?usp=sharing" target="_blank" class="hover:text-white transition">Terms of Service</a>
+                <a href="#" class="hover:text-white transition">Cookie Policy</a>
+            </div>
+            <p class="flex items-center gap-1 italic">Designed for <span class="text-cyan-500 font-bold">Innovation</span></p>
+        </div>
+    </div>
 </footer>
 
 <a href="#contact" class="fixed bottom-6 right-6 bg-cyan-500 text-white px-6 py-3 rounded-full shadow-lg z-30">Start Project</a>
